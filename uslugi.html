@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Obszary Wsparcia - Dr Anna Kowalska</title>
+    <meta name="description"
+        content="Obszary wsparcia: Lęk i stres, kryzys w relacjach, rozwój osobisty. Sprawdź, jak mogę Ci pomóc odzyskać równowagę i poprawić jakość życia." />
+    <!-- Skrypty Analityczne -->
+    <!-- 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=TWOJE-ID-TUTAJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'TWOJE-ID-TUTAJ');
+    </script>
+    -->
+    <script>
+        tailwind = {
+            config: {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        colors: {
+                            "primary": "#1A3636",
+                            "background-light": "#F5F2EB",
+                            "background-dark": "#102222",
+                            "surface": "#FFFFFF",
+                            "text-main": "#2C3333",
+                            "muted": "#7A8B8B",
+                            "accent": "#D4AF37",
+                            "accent-gold": "#D4AF37",
+                            "dark-green": "#1A3636",
+                            "brand-accent-blue": "#A7C7E7",
+                            "brand-accent-green": "#C1E1C1"
+                        },
+                        fontFamily: {
+                            "display": ["Newsreader", "serif"],
+                            "body": ["Newsreader", "serif"],
+                            "heading": ['Playfair Display', 'serif']
+                        },
+                        borderRadius: {
+                            "DEFAULT": "0.125rem",
+                            "sm": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem",
+                            "card": "1rem"
+                        },
+                        boxShadow: {
+                            "elegant": "0 20px 40px rgba(26, 54, 54, 0.05)",
+                            "soft": "0 10px 40px -10px rgba(74, 64, 58, 0.08)"
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,200..800&family=Playfair+Display:wght@400;600&display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap"
+        rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <script src="js/main.js"></script>
+</head>
+
+<body class="min-h-screen flex flex-col bg-[#F5F2EB]">
+    <!-- Baner Cookies -->
+    <!-- 
+    <div id="cookie-banner" ...>...</div>
+    -->
+
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 py-3 bg-transparent">
+        <div class="px-4 lg:px-20 xl:px-40 flex flex-1 justify-center w-full">
+            <div class="flex items-center justify-between w-full max-w-[1200px]">
+                <a href="index.html" class="flex items-center gap-4 text-text-main group">
+                    <div class="size-6 text-dark-green group-hover:scale-110 transition-transform">
+                        <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <h2
+                        class="text-text-main text-2xl font-bold leading-tight font-display group-hover:text-dark-green transition-colors">
+                        Dr Anna Kowalska</h2>
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-9">
+                    <a href="o-mnie.html"
+                        class="text-text-main text-sm font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">O
+                        MNIE</a>
+                    <a href="uslugi.html"
+                        class="text-accent-gold text-sm font-bold uppercase tracking-wider transition-colors border-b-2 border-accent-gold pb-1 mt-1">USŁUGI</a>
+                    <a href="pytania.html"
+                        class="text-text-main text-sm font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">PYTANIA</a>
+                    <a href="kontakt.html"
+                        class="text-text-main text-sm font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">KONTAKT</a>
+                </nav>
+
+                <button id="mobile-menu-btn"
+                    class="lg:hidden text-text-main focus:outline-none hover:text-accent-gold mt-1">
+                    <span class="material-symbols-outlined text-4xl leading-none">menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-[#F5F2EB] z-50 transform -translate-x-full transition-transform duration-300 lg:hidden flex flex-col p-8">
+        <div class="flex justify-end">
+            <button id="close-mobile-menu" class="text-text-main hover:text-accent-gold focus:outline-none mt-2">
+                <span class="material-symbols-outlined text-4xl leading-none">close</span>
+            </button>
+        </div>
+        <nav class="flex flex-col gap-8 mt-16 items-center">
+            <a href="index.html"
+                class="text-text-main text-2xl font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">Strona
+                Główna</a>
+            <a href="o-mnie.html"
+                class="text-text-main text-2xl font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">O
+                Mnie</a>
+            <a href="uslugi.html"
+                class="text-text-main text-2xl font-medium uppercase tracking-wider hover:text-accent-gold transition-colors text-accent-gold border-b border-accent-gold/30 pb-2">Usługi</a>
+            <a href="pytania.html"
+                class="text-text-main text-2xl font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">Pytania</a>
+            <a href="kontakt.html"
+                class="text-text-main text-2xl font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">Kontakt</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-[1200px] w-full mx-auto px-6 py-20 lg:py-32 pt-[160px]">
+        <!-- Section Header -->
+        <div class="text-center mb-16 lg:mb-24 max-w-2xl mx-auto fade-in-section">
+            <h1 class="font-heading text-4xl md:text-5xl lg:text-[56px] font-semibold text-primary mb-6 leading-tight">
+                Jak mogę Ci pomóc?
+            </h1>
+            <p class="text-lg md:text-xl text-text-main/80 font-light leading-relaxed font-body">
+                Każdy z nas czasem potrzebuje wsparcia. Zobacz, w jakich obszarach możemy wspólnie pracować nad Twoim
+                lepszym samopoczuciem.
+            </p>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 fade-in-section"
+            style="transition-delay: 200ms;">
+            <!-- Card 1: Lęk i stres -->
+            <article
+                class="bg-surface rounded-card p-10 shadow-soft border border-transparent hover:border-accent-gold hover:-translate-y-2 transition-all duration-500 ease-out cursor-pointer group flex flex-col h-full">
+                <div
+                    class="w-20 h-20 rounded-full bg-brand-accent-blue/30 flex items-center justify-center mb-8 text-primary group-hover:bg-brand-accent-blue/50 transition-colors duration-300 mx-auto">
+                    <span class="material-symbols-outlined text-4xl">cloud</span>
+                </div>
+                <h2 class="font-heading text-2xl font-semibold text-center text-primary mb-4 tracking-tight">
+                    Lęk i stres
+                </h2>
+                <p class="text-text-main/80 text-base leading-relaxed font-light text-center flex-grow font-body">
+                    Znajdź bezpieczną przestrzeń, aby poradzić sobie z przytłaczającymi emocjami, przewlekłym napięciem
+                    i odzyskać wewnętrzny spokój w codziennym życiu.
+                </p>
+            </article>
+
+            <!-- Card 2: Kryzys w relacjach -->
+            <article
+                class="bg-surface rounded-card p-10 shadow-soft border border-transparent hover:border-accent-gold hover:-translate-y-2 transition-all duration-500 ease-out cursor-pointer group flex flex-col h-full">
+                <div
+                    class="w-20 h-20 rounded-full bg-accent-gold/20 flex items-center justify-center mb-8 text-accent-gold group-hover:bg-accent-gold/40 transition-colors duration-300 mx-auto">
+                    <span class="material-symbols-outlined text-4xl">favorite</span>
+                </div>
+                <h2 class="font-heading text-2xl font-semibold text-center text-primary mb-4 tracking-tight">
+                    Kryzys w relacjach
+                </h2>
+                <p class="text-text-main/80 text-base leading-relaxed font-light text-center flex-grow font-body">
+                    Przepracuj trudności komunikacyjne, odbuduj utraconą bliskość i zrozumienie w bezpiecznym
+                    środowisku, wolnym od oceny.
+                </p>
+            </article>
+
+            <!-- Card 3: Rozwój osobisty -->
+            <article
+                class="bg-surface rounded-card p-10 shadow-soft border border-transparent hover:border-accent-gold hover:-translate-y-2 transition-all duration-500 ease-out cursor-pointer group flex flex-col h-full">
+                <div
+                    class="w-20 h-20 rounded-full bg-brand-accent-green/40 flex items-center justify-center mb-8 text-dark-green group-hover:bg-brand-accent-green/60 transition-colors duration-300 mx-auto">
+                    <span class="material-symbols-outlined text-4xl">lightbulb</span>
+                </div>
+                <h2 class="font-heading text-2xl font-semibold text-center text-primary mb-4 tracking-tight">
+                    Rozwój osobisty
+                </h2>
+                <p class="text-text-main/80 text-base leading-relaxed font-light text-center flex-grow font-body">
+                    Odkryj swoje prawdziwe potrzeby, naucz się stawiać zdrowe granice i zbuduj głębszą, bardziej
+                    akceptującą relację z samym sobą.
+                </p>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-green text-background-light py-8 px-4 lg:px-20 text-center text-sm font-light mt-auto">
+        <p>&copy; 2026 Dr Anna Kowalska. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+</body>
+
+</html>

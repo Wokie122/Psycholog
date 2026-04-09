@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pl">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Dr Anna Kowalska - O Mnie i Kwalifikacje</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500&amp;family=Playfair+Display:wght@600&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1A3636",
+                        "background-light": "#F5F2EB",
+                        "background-dark": "#102222",
+                        "surface": "#FFFFFF",
+                        "text-main": "#2C3333",
+                        "muted": "#7A8B8B",
+                        "accent": "#D4AF37",
+                    },
+                    fontFamily: {
+                        "heading": ['Playfair Display', 'serif'],
+                        "body": ['Outfit', 'sans-serif'],
+                        "display": ["Newsreader"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0px",
+                        "sm": "2px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    boxShadow: {
+                        "elegant": "0 20px 40px rgba(26, 54, 54, 0.05)"
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .drop-cap::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            float: left;
+            line-height: 0.8;
+            padding-right: 0.5rem;
+            padding-top: 0.2rem;
+            color: #1A3636;
+            font-weight: 600;
+        }
+
+        /* Ensures hover translation is smooth */
+        .cert-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cert-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(26, 54, 54, 0.05);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light text-text-main font-body antialiased selection:bg-accent selection:text-white">
+    <main class="min-h-screen py-[120px] px-6 lg:px-8">
+        <!-- Bio Section -->
+        <section class="max-w-[800px] mx-auto flex flex-col items-center text-center mb-24">
+            <!-- Gold Accent Line -->
+            <div class="w-10 h-[2px] bg-accent mb-8"></div>
+            <h1 class="font-heading text-primary text-[32px] md:text-[56px] font-semibold mb-8 leading-tight">
+                O Mnie i Kwalifikacje
+            </h1>
+            <div class="text-left font-body font-light text-[18px] leading-relaxed text-text-main space-y-6">
+                <p class="drop-cap">
+                    Praktykę psychoterapeutyczną prowadzę od ponad 15 lat, pomagając klientom w odnajdywaniu równowagi i
+                    budowaniu satysfakcjonującego życia. Moje podejście opiera się na głębokim zrozumieniu
+                    indywidualnych potrzeb oraz tworzeniu bezpiecznej, poufnej przestrzeni do pracy nad sobą. Wierzę, że
+                    każda osoba posiada w sobie zasoby do przezwyciężenia trudności, a rola terapeuty polega na
+                    umiejętnym towarzyszeniu w tym procesie odkrywania.
+                </p>
+                <p>
+                    Współpracuję zarówno z klientami indywidualnymi poszukującymi wsparcia w kryzysach życiowych, jak i
+                    kadrą zarządzającą, oferując executive coaching. Łączę rygorystyczne wykształcenie akademickie z
+                    bogatym doświadczeniem klinicznym, nieustannie podnosząc swoje kwalifikacje poprzez regularną
+                    superwizję i uczestnictwo w międzynarodowych szkoleniach.
+                </p>
+            </div>
+        </section>
+        <!-- Certificates Grid Section -->
+        <section class="max-w-[1200px] mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Certificate Card 1 -->
+                <div
+                    class="cert-card border border-muted bg-background-light p-8 flex flex-col items-center text-center">
+                    <div class="text-accent mb-6">
+                        <span class="material-symbols-outlined text-[32px]">workspace_premium</span>
+                    </div>
+                    <h3 class="font-heading text-primary text-[18px] font-semibold mb-3">
+                        Certyfikowany Psychoterapeuta PTP
+                    </h3>
+                    <p class="font-body font-light text-[14px] text-muted leading-relaxed">
+                        Polskie Towarzystwo Psychologiczne. Pełne uprawnienia do prowadzenia psychoterapii zgodnie ze
+                        standardami PTP.
+                    </p>
+                </div>
+                <!-- Certificate Card 2 -->
+                <div
+                    class="cert-card border border-muted bg-background-light p-8 flex flex-col items-center text-center">
+                    <div class="text-accent mb-6">
+                        <span class="material-symbols-outlined text-[32px]">school</span>
+                    </div>
+                    <h3 class="font-heading text-primary text-[18px] font-semibold mb-3">
+                        Executive Coach ICC
+                    </h3>
+                    <p class="font-body font-light text-[14px] text-muted leading-relaxed">
+                        International Coaching Community. Akredytacja w zakresie coachingu biznesowego i wsparcia kadry
+                        menedżerskiej.
+                    </p>
+                </div>
+                <!-- Certificate Card 3 -->
+                <div
+                    class="cert-card border border-muted bg-background-light p-8 flex flex-col items-center text-center">
+                    <div class="text-accent mb-6">
+                        <span class="material-symbols-outlined text-[32px]">psychology</span>
+                    </div>
+                    <h3 class="font-heading text-primary text-[18px] font-semibold mb-3">
+                        Terapia EMDR
+                    </h3>
+                    <p class="font-body font-light text-[14px] text-muted leading-relaxed">
+                        Polskie Towarzystwo Terapii EMDR. Zaawansowane szkolenie w leczeniu traumy i zespołu stresu
+                        pourazowego.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

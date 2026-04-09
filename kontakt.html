@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontakt - Dr Anna Kowalska</title>
+    <meta name="description"
+        content="Skontaktuj się i umów pierwszą wizytę. Zróbmy ten pierwszy krok. Wypełnij formularz kontaktowy do dr Anny Kowalskiej." />
+
+    <script>
+        tailwind = {
+            config: {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        colors: {
+                            "primary": "#1A3636",
+                            "background-light": "#F5F2EB",
+                            "background-dark": "#102222",
+                            "surface": "#FFFFFF",
+                            "text-main": "#2C3333",
+                            "muted": "#7A8B8B",
+                            "accent": "#D4AF37",
+                            "accent-gold": "#D4AF37",
+                            "dark-green": "#1A3636",
+                            "brand-accent-blue": "#A7C7E7",
+                            "brand-accent-green": "#C1E1C1"
+                        },
+                        fontFamily: {
+                            "display": ["Newsreader", "serif"],
+                            "body": ["Newsreader", "serif"],
+                            "heading": ['Playfair Display', 'serif']
+                        },
+                        borderRadius: {
+                            "DEFAULT": "0.125rem",
+                            "sm": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem",
+                            "card": "1rem"
+                        },
+                        boxShadow: {
+                            "elegant": "0 20px 40px rgba(26, 54, 54, 0.05)",
+                            "soft": "0 10px 40px -10px rgba(74, 64, 58, 0.08)"
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,200..800&family=Playfair+Display:wght@400;600&display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap"
+        rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <script src="js/main.js"></script>
+</head>
+
+<body class="min-h-screen flex flex-col bg-[#F5F2EB]">
+
+    <header id="main-header" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 py-3 bg-transparent">
+        <div class="px-4 lg:px-20 xl:px-40 flex flex-1 justify-center w-full">
+            <div class="flex items-center justify-between w-full max-w-[1200px]">
+                <a href="index.html" class="flex items-center gap-4 text-text-main group">
+                    <div class="size-6 text-dark-green group-hover:scale-110 transition-transform">
+                        <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M42.4379 44C42.4379 44 36.0744 33.9038 41.1692 24C46.8624 12.9336 42.2078 4 42.2078 4L7.01134 4C7.01134 4 11.6577 12.932 5.96912 23.9969C0.876273 33.9029 7.27094 44 7.27094 44L42.4379 44Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <h2
+                        class="text-text-main text-2xl font-bold leading-tight font-display group-hover:text-dark-green transition-colors">
+                        Dr Anna Kowalska</h2>
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-9">
+                    <a href="o-mnie.html"
+                        class="text-text-main text-sm font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">O
+                        MNIE</a>
+                    <a href="uslugi.html"
+                        class="text-text-main text-sm font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">USŁUGI</a>
+                    <a href="pytania.html"
+                        class="text-text-main text-sm font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">PYTANIA</a>
+                    <a href="kontakt.html"
+                        class="text-accent-gold text-sm font-bold uppercase tracking-wider transition-colors border-b-2 border-accent-gold pb-1 mt-1">KONTAKT</a>
+                </nav>
+
+                <button id="mobile-menu-btn"
+                    class="lg:hidden text-text-main focus:outline-none hover:text-accent-gold mt-1">
+                    <span class="material-symbols-outlined text-4xl leading-none">menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div id="mobile-menu"
+        class="fixed inset-0 bg-[#F5F2EB] z-50 transform -translate-x-full transition-transform duration-300 lg:hidden flex flex-col p-8">
+        <div class="flex justify-end">
+            <button id="close-mobile-menu" class="text-text-main hover:text-accent-gold focus:outline-none mt-2">
+                <span class="material-symbols-outlined text-4xl leading-none">close</span>
+            </button>
+        </div>
+        <nav class="flex flex-col gap-8 mt-16 items-center">
+            <a href="index.html"
+                class="text-text-main text-2xl font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">Strona
+                Główna</a>
+            <a href="o-mnie.html"
+                class="text-text-main text-2xl font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">O
+                Mnie</a>
+            <a href="uslugi.html"
+                class="text-text-main text-2xl font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">Usługi</a>
+            <a href="pytania.html"
+                class="text-text-main text-2xl font-medium uppercase tracking-wider hover:text-accent-gold transition-colors">Pytania</a>
+            <a href="kontakt.html"
+                class="text-text-main text-2xl font-medium uppercase tracking-wider hover:text-accent-gold transition-colors text-accent-gold border-b border-accent-gold/30 pb-2">Kontakt</a>
+        </nav>
+    </div>
+
+    <main class="flex-grow w-full max-w-2xl mx-auto px-6 py-16 md:py-24 pt-[160px]">
+        <div class="bg-brand-accent-blue rounded-[32px] p-8 md:p-12 shadow-soft relative overflow-hidden transition-all duration-500 ease-in-out fade-in-section"
+            id="form-container">
+            <div class="text-center mb-10">
+                <h1 class="font-heading text-4xl md:text-5xl font-extrabold tracking-tight text-text-main mb-4">Zróbmy
+                    ten pierwszy krok.</h1>
+                <p class="text-lg text-text-main/80 font-light font-body">Wypełnij formularz poniżej, a ja odezwę się do
+                    Ciebie, aby ustalić szczegóły.</p>
+            </div>
+
+            <form class="space-y-6 relative z-10 opacity-100 transition-opacity duration-300" id="contact-form">
+                <div class="space-y-2">
+                    <label class="block text-base font-medium text-text-main pl-4 font-body" for="name">Imię</label>
+                    <input
+                        class="w-full bg-[#FDF8F5] border-none rounded-[16px] px-6 py-4 text-text-main placeholder:text-muted focus:ring-2 focus:ring-accent-gold transition-shadow duration-200"
+                        id="name" name="name" placeholder="Wpisz swoje imię" type="text" />
+                </div>
+
+                <div class="space-y-2">
+                    <label class="block text-base font-medium text-text-main pl-4 font-body" for="email">Adres
+                        e-mail</label>
+                    <input
+                        class="w-full bg-[#FDF8F5] border-none rounded-[16px] px-6 py-4 text-text-main placeholder:text-muted focus:ring-2 focus:ring-accent-gold transition-shadow duration-200"
+                        id="email" name="email" placeholder="twoj@email.com" type="email" />
+                </div>
+
+                <div class="space-y-2">
+                    <label class="block text-base font-medium text-text-main pl-4 font-body" for="message">Krótka
+                        wiadomość <span class="text-muted font-normal text-sm font-body">(Opcjonalnie)</span></label>
+                    <textarea
+                        class="w-full bg-[#FDF8F5] border-none rounded-[16px] px-6 py-4 text-text-main placeholder:text-muted focus:ring-2 focus:ring-accent-gold transition-shadow duration-200 resize-none font-body"
+                        id="message" name="message" placeholder="O czym chcial(a)byś porozmawiać?" rows="4"></textarea>
+                </div>
+
+                <button
+                    class="w-full bg-dark-green hover:bg-primary text-surface font-semibold text-[15px] uppercase tracking-wider py-5 rounded-full shadow-md hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200 flex justify-center items-center gap-2 group"
+                    id="submit-btn" onclick="simulateSubmit()" type="button">
+                    <span id="btn-text">Wyślij wiadomość</span>
+                    <span class="material-symbols-outlined transition-transform group-hover:translate-x-1"
+                        id="btn-icon">send</span>
+                    <span class="material-symbols-outlined animate-spin hidden"
+                        id="btn-spinner">progress_activity</span>
+                </button>
+            </form>
+
+            <div class="absolute inset-0 flex flex-col items-center justify-center p-8 text-center opacity-0 pointer-events-none transition-opacity duration-500 z-0 bg-brand-accent-blue rounded-[32px]"
+                id="success-state">
+                <div
+                    class="w-20 h-20 bg-[#FDF8F5] rounded-full flex items-center justify-center mb-6 shadow-soft text-primary">
+                    <span class="material-symbols-outlined text-5xl">check_circle</span>
+                </div>
+                <h3 class="font-heading text-3xl font-extrabold text-text-main mb-4">Dziękuję.</h3>
+                <p class="text-xl text-text-main/90 max-w-sm mx-auto leading-relaxed font-light font-body">
+                    Twoja wiadomość została wysłana. Odezwę się do Ciebie w ciągu 24 godzin.
+                </p>
+                <button
+                    class="mt-8 text-text-main/60 hover:text-primary transition-colors font-medium border-b border-transparent hover:border-primary pb-1"
+                    onclick="resetForm()">
+                    Wróć do formularza
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark-green text-background-light py-8 px-4 lg:px-20 text-center text-sm font-light mt-auto">
+        <p>&copy; 2026 Dr Anna Kowalska. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+    <script>
+        function simulateSubmit() {
+            const btn = document.getElementById('submit-btn');
+            const btnText = document.getElementById('btn-text');
+            const btnIcon = document.getElementById('btn-icon');
+            const btnSpinner = document.getElementById('btn-spinner');
+            const form = document.getElementById('contact-form');
+            const successState = document.getElementById('success-state');
+
+            btn.classList.add('opacity-80', 'cursor-not-allowed');
+            btnText.innerText = 'Wysyłanie...';
+            btnIcon.classList.add('hidden');
+            btnSpinner.classList.remove('hidden');
+
+            setTimeout(() => {
+                form.classList.remove('opacity-100', 'z-10');
+                form.classList.add('opacity-0', '-z-10', 'pointer-events-none');
+
+                successState.classList.remove('opacity-0', 'pointer-events-none', 'z-0');
+                successState.classList.add('opacity-100', 'pointer-events-auto', 'z-20');
+            }, 1000);
+        }
+
+        function resetForm() {
+            const btn = document.getElementById('submit-btn');
+            const btnText = document.getElementById('btn-text');
+            const btnIcon = document.getElementById('btn-icon');
+            const btnSpinner = document.getElementById('btn-spinner');
+            const form = document.getElementById('contact-form');
+            const successState = document.getElementById('success-state');
+
+            btn.classList.remove('opacity-80', 'cursor-not-allowed');
+            btnText.innerText = 'Wyślij wiadomość';
+            btnIcon.classList.remove('hidden');
+            btnSpinner.classList.add('hidden');
+
+            document.getElementById('name').value = '';
+            document.getElementById('email').value = '';
+            document.getElementById('message').value = '';
+
+            successState.classList.remove('opacity-100', 'pointer-events-auto', 'z-20');
+            successState.classList.add('opacity-0', 'pointer-events-none', 'z-0');
+
+            setTimeout(() => {
+                form.classList.remove('opacity-0', '-z-10', 'pointer-events-none');
+                form.classList.add('opacity-100', 'z-10');
+            }, 300);
+        }
+    </script>
+</body>
+
+</html>

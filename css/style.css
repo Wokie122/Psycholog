@@ -1,0 +1,71 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F5F2EB;
+    color: #2C3333;
+    font-family: 'Newsreader', serif;
+    overflow-x: hidden;
+}
+
+/* Skrypty ukrywające powiadomienia i politykę cookies */
+.cookie-banner-wrapper.hidden {
+    display: none;
+}
+
+/* Animacje (Intersection Observer) */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(20px);
+    visibility: hidden;
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    will-change: opacity, transform, visibility;
+}
+
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: none;
+    visibility: visible;
+}
+
+/* Dodatkowe klasy ubytkowe przeniesione z monolitowych stron */
+.drop-cap::first-letter {
+    font-family: 'Newsreader', serif;
+    font-size: 3.5rem;
+    float: left;
+    line-height: 0.8;
+    padding-right: 0.5rem;
+    padding-top: 0.2rem;
+    color: #1A3636;
+    font-weight: 600;
+}
+
+.cert-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.cert-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(26, 54, 54, 0.05);
+}
+
+.rounded-card {
+    border-radius: 1rem;
+}
+
+/* Akordeon (Q&A) */
+.accordion-content {
+    transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out, padding 0.3s ease-in-out;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+}
+.accordion-toggle:checked ~ .accordion-content {
+    max-height: 500px;
+    opacity: 1;
+    padding-top: 1rem;
+    padding-bottom: 1.5rem;
+}
+.accordion-toggle:checked ~ .accordion-header .chevron {
+    transform: rotate(180deg);
+}
